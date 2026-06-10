@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #000;
+    color: #fff;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+/* SECTION CENTRÉE */
+.profile-section {
+    height: 100vh; /* 🔥 centre vertical */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+/* IMAGE */
+.profile-image img {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 5px solid #d4af37;
+    box-shadow: 0 0 40px rgba(212,175,55,0.4);
+}
+
+/* TEXTE */
+.profile-text {
+    max-width: 500px;
+}
+
+/* TITRE PRINCIPAL */
+.profile-text h1 {
+    font-size: 3rem;
+    font-family: 'Cinzel', serif;
+}
+
+.profile-text h1 span {
+    color: #d4af37;
+}
+
+/* SOUS TITRE */
+.profile-text h2 {
+    font-size: 2rem;
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+/* PARAGRAPHE */
+.profile-text p {
+    font-size: 1.2rem;
+    color: #ccc;
+    line-height: 1.6;
+}
+
+/* INPUT */
+input[type="file"] {
+    background: transparent;
+    color: #fff;
+    border: 1px solid #d4af37;
+}
+
+/* BUTTON */
+.btn-warning {
+    font-family: 'Cinzel', serif;
+}
+
+.btn-outline-warning {
+    border: 1px solid #d4af37;
+    color: #d4af37;
+}
+
+.btn-outline-warning:hover {
+    background: #d4af37;
+    color: #000;
+}

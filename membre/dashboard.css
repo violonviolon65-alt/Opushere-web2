@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:wght@300;400;500;600&display=swap');
+
+/* ===== BODY ===== */
+body{
+    font-family: 'Poppins', sans-serif;
+
+    background: url("dashh.jpeg") no-repeat center center fixed;
+    background-size: 60% auto;  /* ajuste ici */
+
+    background-color: black;
+    min-height: 100vh;
+    color: #f5f5f5;
+}
+
+/* 🌑 OVERLAY */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35); /* ✅ réduit de 0.55 → 0.35 */
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* contenu au-dessus de l'overlay */
+body > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ===== TITRES ===== */
+h1, h2, h3 {
+  font-family: 'Cinzel', serif;
+  color: #d4af37;
+  letter-spacing: 2px;
+  text-shadow: 0 0 15px rgba(212,175,55,0.4);
+}
+
+/* ===== TEXTES ===== */
+p {
+  font-size: 1.2rem;
+  color: #e8dcc2;
+  line-height: 1.8;
+}
+
+/* ===== STRONG ===== */
+strong {
+  color: #ffd700;
+}
+
+/* ===== CARD DASHBOARD ===== */
+.card-custom {
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(212,175,55,0.4);
+  border-radius: 20px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s ease;
+}
+
+.card-custom:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(212,175,55,0.25);
+}
+
+.card-custom h4 {
+  font-family: 'Cinzel', serif;
+  color: #d4af37;
+}
+
+.card-custom i {
+  color: #d4af37;
+  font-size: 1.5rem;
+}
+
+/* ===== BOUTONS ===== */
+.btn-warning {
+  background: #d4af37;
+  border: none;
+  color: black;
+  font-family: 'Cinzel', serif;
+  border-radius: 50px;
+  padding: 10px 20px;
+}
+
+.btn-warning:hover {
+  background: #f5d76e;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background-color: rgba(0, 0, 0, 0.5); /* ✅ réduit de 0.7 → 0.5 */
+  border-bottom: 1px solid rgba(212,175,55,0.3);
+}
+
+/* ===== CONTAINER DASHBOARD ===== */
+.dashboard-container {
+  padding: 40px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #e6d8a8;
+  background: rgba(0, 0, 0, 0.5); /* ✅ réduit de 0.7 → 0.5 */
+  margin-top: 40px;
+}

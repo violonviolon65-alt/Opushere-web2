@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Cormorant Garamond', serif;
+  color: #f5e5b8;
+  line-height: 1.7;
+}
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Image de fond pleine page */
+.login-hero {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: url('acc3.jpg') no-repeat center center/cover;
+}
+
+.login-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(3px);
+  z-index: 1;
+}
+
+/* Carte login TRANSPARENTE */
+.login-card {
+  position: relative;
+  z-index: 2;
+  background: rgba(26, 26, 26, 0.55) !important; /* plus transparent */
+  backdrop-filter: blur(15px); /* effet vitré */
+  -webkit-backdrop-filter: blur(15px);
+  border-radius: 20px !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3), 0 0 30px rgba(212, 175, 55, 0.3) !important;
+  width: 350px;
+  max-width: 90%;
+  color: #fff !important;
+  border: 1px solid rgba(212, 175, 55, 0.2) !important;
+  padding: 30px 25px 20px 25px !important;
+}
+
+.login-card h2 {
+  font-family: 'Cinzel', serif;
+  color: #ffd700;
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+  margin-bottom: 20px !important;
+  text-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+}
+
+/* Inputs */
+.login-card .form-control {
+  background: rgba(255, 255, 255, 0.08); /* plus transparent */
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  padding: 10px 15px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  margin-bottom: 12px !important;
+}
+
+.login-card .form-control:focus {
+  outline: none;
+  border-color: #d4af37;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.login-card .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+  font-family: 'Cormorant Garamond', serif;
+}
+
+/* Bouton connexion */
+.btn-login {
+  background: linear-gradient(90deg, #d4af37, #f5d76e);
+  border: none;
+  color: #000;
+  font-weight: bold;
+  font-family: 'Cinzel', serif;
+  padding: 10px 0;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+  font-size: 1rem;
+  margin-bottom: 10px !important;
+}
+
+.btn-login:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.8);
+  color: #000;
+}
+
+/* Bouton retour */
+.btn-retour {
+  display: block;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.6);
+  font-family: 'Cinzel', serif;
+  font-size: 0.8rem;
+  padding: 8px 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+  background: transparent;
+  margin-bottom: 8px !important;
+}
+
+.btn-retour:hover {
+  color: #d4af37;
+  border-color: rgba(212, 175, 55, 0.4);
+  background: rgba(212, 175, 55, 0.08);
+}
+
+/* Erreur */
+.text-danger {
+  color: #ff6b6b !important;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.9rem;
+  margin-bottom: 10px !important;
+}
+
+/* Boutons sociaux */
+.btn-facebook,
+.btn-instagram,
+.btn-whatsapp {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn-facebook { background-color: #1877f2; }
+.btn-facebook:hover {
+  background: linear-gradient(135deg, #1877f2, #4a8ef5);
+  transform: scale(1.3) rotate(10deg);
+  box-shadow: 0 0 20px #1877f2;
+  color: #fff;
+}
+
+.btn-instagram { background: linear-gradient(45deg, #feda75, #d62976, #8134af, #515bd4); }
+.btn-instagram:hover {
+  transform: scale(1.3) rotate(10deg);
+  box-shadow: 0 0 20px #d62976;
+  color: #fff;
+}
+
+.btn-whatsapp { background-color: #25d366; }
+.btn-whatsapp:hover {
+  transform: scale(1.3) rotate(10deg);
+  box-shadow: 0 0 20px #25d366;
+  color: #fff;
+}
